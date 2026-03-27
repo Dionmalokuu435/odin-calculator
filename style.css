@@ -1,0 +1,82 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 100vh;
+    width: 100%;
+}
+
+button {
+    height: 50px;
+    width: 50px;
+    margin: 5px;
+    font-size: 20px;
+}
+
+.number {
+    border: 1px solid greenyellow;
+    border-radius: 10px;
+}
+
+.operator {
+    border: 1px solid greenyellow;
+    border-radius: 10px;
+}
+
+.decimal {
+    border: 1px solid gold;
+    border-radius: 10px;
+}
+
+.equal {
+    border: 1px solid pink;
+    border-radius: 10px;
+}
+
+#clear-btn {
+    border: 1px solid violet;
+    border-radius: 10px;
+}
+
+.number:hover,
+.operator:hover,
+.decimal:hover,
+.equal:hover,
+#clear-btn:hover {
+    background-color: palegreen;
+    cursor: pointer;
+}
+
+.first-row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.screen {
+    width: 300px;
+    border: 1px solid pink;
+    height: 75px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.previous {
+    font-size: 20px;
+}
+
+.current {
+    font-size: 30px;
+}
+
+.other-row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
